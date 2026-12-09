@@ -1,0 +1,16 @@
+{
+	"compatibility_date": "2025-10-08",
+	"main": "src/index.ts",
+	"name": "dsh",
+	"upload_source_maps": true,
+	"d1_databases": [
+		{
+			"binding": "DB",
+			"database_id": "490e584b-ef00-46ef-a3fb-85431c48c265",
+			"database_name": "dsh-database"
+		}
+	],
+	"observability": {
+		"enabled": true
+	}
+}
